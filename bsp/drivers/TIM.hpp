@@ -4,6 +4,7 @@
 #include "System.hpp"
 #include "SystemTypes.hpp"
 
+#include "stm32g4xx_hal_tim.h"
 
 // 定时器类
 class TIM
